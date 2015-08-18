@@ -1,4 +1,5 @@
 * [The Real Best Practices to Save/Restore Activity's and Fragment's state.](http://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en)
+* [Async task worries](https://plus.google.com/+prathamkesarkar/posts/bcLaHKVXLbM)
 
 # Design
 * [Codelab for Android Design Support Library](http://inthecheesefactory.com/blog/android-design-support-library-codelab/en)
