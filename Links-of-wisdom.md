@@ -3,3 +3,4 @@
 # Design
 * [Codelab for Android Design Support Library](http://inthecheesefactory.com/blog/android-design-support-library-codelab/en)
 * [Exploring the new Android Design Support Library](https://medium.com/ribot-labs/exploring-the-new-android-design-support-library-b7cda56d2c32)
+* [Collapsible toolbar](https://plus.google.com/117115150007173229409/posts/GHc4F69LjwX)
