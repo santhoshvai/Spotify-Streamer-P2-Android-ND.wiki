@@ -7,4 +7,4 @@
 * [Collapsible toolbar](https://plus.google.com/117115150007173229409/posts/GHc4F69LjwX)
 
 # handy, but whats it about?
-* https://plus.google.com/+ColtMcAnlis/posts/19P8hh6CZaP
+* [Nice (handrawn) video explaining the MEASURE phase of the rendering pipeline, and why it can cause perf problems](https://plus.google.com/+ColtMcAnlis/posts/19P8hh6CZaP)
